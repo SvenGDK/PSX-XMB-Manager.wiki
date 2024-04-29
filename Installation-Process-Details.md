@@ -1,5 +1,3 @@
-# Installation Process Details
-
 How games will be installed when hitting "Install on PSX" :
 1. Installation of the game with **hdl_dump ** & **-hide** option
 2. Creation of the same partition as **"PP"** partition using **pfsshell**
