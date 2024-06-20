@@ -1,6 +1,6 @@
 In order to play PS2 games you will need to have Open PS2 Loader installed on your HDD in the OPL+ partition.
 
-### You can get Open PS2 Loader from here
+### Download Open PS2 Loader
 - Try first with the official build: https://github.com/ps2homebrew/Open-PS2-Loader
 - If the official build doesn't work (like in my case) then you can get a working build from here: https://github.com/SvenGDK/Open-PS2-Loader
 
