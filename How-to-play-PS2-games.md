@@ -12,6 +12,6 @@ In order to play PS2 games you will need to have Open PS2 Loader installed on yo
 1. Copy **OPNPS2LD.ELF** to an USB drive and start it using **u/wLaunchELF**
 2. Select **"Exit"** to close Open PS2 Loader and get back into **u/wLaunchELF**
 3. Go to your USB drive and select **OPNPS2LD.ELF** -> press **R1** -> **Copy**
-4. Go back to the main menu of the **u/wLaunchELF** and open **hdd0:/**
+4. Go back to the main menu of **u/wLaunchELF** and open **hdd0:/**
 5. Open the newly created **OPL+** partition and paste **OPNPS2LD.ELF** into it using **R1 -> Paste**
 
